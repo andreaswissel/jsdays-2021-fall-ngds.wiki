@@ -1,1 +1,1 @@
-Welcome to the jsdays-2021-fall-ngds wiki!
+In this wiki, you can find our labs for this workshop. Please select a lab from the sidebar on the right.
